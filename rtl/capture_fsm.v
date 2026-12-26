@@ -59,13 +59,9 @@ module capture_fsm (
                     if (sample_enable && sample_count < pre_trigger_count)
                         sample_count <= sample_count + 1;
 
-                    // The trigger engine reports the event after the
-                    // triggering sample has already been written.
-                    if (trigger_detected && sample_count >= pre_trigger_count) begin
+                    if (sample_enable && trigger_detected && sample_count >= pre_trigger_count) begin
 
-                        // Current write address points to the NEXT location.
-                        // Subtract one to identify the triggering sample.
-                        trigger_address <= current_write_address - 17'd1;
+                        trigger_address <= current_write_address;
 
                         post_count <= 0;
 
@@ -84,13 +80,18 @@ module capture_fsm (
                             state <= DONE;
                     end
                 end
+			DONE: begin
+    				capture_done <= 1;
 
-                DONE: begin
-                    capture_done <= 1;
-
-                    if (start_capture)
-                        state <= IDLE;
-                end
+    				if (start_capture) begin
+       				 capture_done <= 0;
+        			 sample_count <= 0;
+                                 post_count <= 0;
+                                 state <= PRE_TRIGGER;
+   			 end
+		end
+        	
+	
 
                 default: state <= IDLE;
 

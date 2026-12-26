@@ -41,6 +41,9 @@ module logic_analyzer_top #(
 
     // Determines when the system should take a sample.
     // All modules use the same FPGA clock.
+    wire sample_enable;
+    wire trigger_hit;
+
     wire [16:0] offload_read_address;
     wire [7:0] offload_read_data;
 
@@ -106,7 +109,7 @@ module logic_analyzer_top #(
         .rst(rst),
         .start_capture(start_capture),
         .sample_enable(sample_enable),
-        .trigger_detected(trigger_detected),
+        .trigger_detected(trigger_hit),
         .pre_trigger_count(pre_trigger_count),
 
         .capture_enable(capture_enable),
