@@ -62,7 +62,8 @@ def decode_uart(data, channel, sample_rate, baud_rate=115200):
                 })
 
             # Move past this frame.
-            i = round(start + 10 * samples_per_bit)
+            # Resume searching after the stop-bit midpoint.
+            i = stop_position + 1
         else:
             i += 1
 
