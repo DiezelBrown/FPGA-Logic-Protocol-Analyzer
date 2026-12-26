@@ -14,9 +14,12 @@ set_property -dict {PACKAGE_PIN H2 IOSTANDARD LVCMOS33} [get_ports {signal_in[6]
 set_property -dict {PACKAGE_PIN G3 IOSTANDARD LVCMOS33} [get_ports {signal_in[7]}]
 
 # Control buttons
+# Control buttons
 set_property -dict {PACKAGE_PIN U18 IOSTANDARD LVCMOS33} [get_ports btn_reset]
 set_property -dict {PACKAGE_PIN T18 IOSTANDARD LVCMOS33} [get_ports btn_capture]
 set_property -dict {PACKAGE_PIN T17 IOSTANDARD LVCMOS33} [get_ports btn_offload]
+set_property -dict {PACKAGE_PIN W19 IOSTANDARD LVCMOS33} [get_ports btn_pre_trigger]
+set_property -dict {PACKAGE_PIN U17 IOSTANDARD LVCMOS33} [get_ports btn_auto]
 
 # Configuration switches
 set_property -dict {PACKAGE_PIN V17 IOSTANDARD LVCMOS33} [get_ports {sw[0]}]
