@@ -1,0 +1,26 @@
+PASS 100 MS/s 32 intervals of 1 clocks
+PASS 50 MS/s 32 intervals of 2 clocks
+PASS 25 MS/s 32 intervals of 4 clocks
+PASS 10 MS/s 32 intervals of 10 clocks
+PASS 5 MS/s 32 intervals of 20 clocks
+PASS 1 MS/s 32 intervals of 100 clocks
+PASS capture rate_code=0 pre=0 actual=0 kind=0 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=0 pre=32768 actual=32768 kind=1 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=0 pre=65536 actual=65536 kind=2 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=0 pre=98304 actual=98304 kind=0 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=3 pre=0 actual=0 kind=0 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=3 pre=32768 actual=32768 kind=1 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=3 pre=65536 actual=65536 kind=2 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=3 pre=98304 actual=98304 kind=0 writes=131072 oldest=0 verified=131072
+PASS capture rate_code=0 pre=32768 actual=32768 kind=2 writes=131109 oldest=37 verified=131072
+Active ns=436906670 baud=2999999.977111816 error=-0.000000763% 33 clocks=873813 34 clocks=436907 cumulative error=1/3 clocks
+PASS transfer 1 all 131072 bytes, 8N1, 33/34 clocks/bit, cumulative=131072
+PASS manual capture/offload, button bounce, hold, release and busy interlock
+PASS capture rate_code=0 pre=32768 actual=32768 kind=0 writes=131143 oldest=71 verified=131072
+Active ns=436906670 baud=2999999.977111816 error=-0.000000763% 33 clocks=873813 34 clocks=436907 cumulative error=1/3 clocks
+PASS transfer 2 all 131072 bytes, 8N1, 33/34 clocks/bit, cumulative=262144
+PASS capture rate_code=0 pre=32768 actual=32768 kind=0 writes=131203 oldest=202 verified=131072
+Active ns=436906670 baud=2999999.977111816 error=-0.000000763% 33 clocks=873813 34 clocks=436907 cumulative error=2/3 clocks
+PASS transfer 3 all 131072 bytes, 8N1, 33/34 clocks/bit, cumulative=393216
+PASS auto two complete transfers and third arm, no writes or restarts during offload
+PASS final validation
